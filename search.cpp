@@ -12,7 +12,7 @@
 using namespace std;
 
 string cleanToken(const string& token) {
-  // TODO student
+  
   string cleanToken = "";
   string lowerToken = "";
   int count = 0;
@@ -54,7 +54,7 @@ string cleanToken(const string& token) {
 
 
 set<string> gatherTokens(const string& text) {
-  // TODO student
+  
 
   string word = "";
   set<string> tokens;
@@ -173,7 +173,7 @@ set<string> findQueryMatches(const map<string, set<string>>& index,
 
 
 void searchEngine(const string& filename) {
-  // TODO student
+  
 
   map<string, set<string>> index;
   string inputQuery;
